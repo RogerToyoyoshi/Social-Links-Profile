@@ -1,0 +1,59 @@
+# Frontend Mentor - Social links profile solution
+
+This is a solution to the [Social links profile challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/social-links-profile-UG32l9m6dQ). Frontend Mentor challenges help you improve your coding skills by building realistic projects. 
+
+## Table of contents
+
+- [Overview](#overview)
+  - [The challenge](#the-challenge)
+  - [Screenshot](#screenshot)
+  - [Links](#links)
+- [My process](#my-process)
+  - [Built with](#built-with)
+  - [What I learned](#what-i-learned)
+  - [Continued development](#continued-development)
+  - [Useful resources](#useful-resources)
+- [Author](#author)
+
+## Overview
+
+### The challenge
+
+Users should be able to:
+
+- See hover and focus states for all interactive elements on the page
+
+### Screenshot
+
+![](./screenshot.jpeg)
+
+### Links
+
+- Solution URL: Will be set in the second commit
+- Live Site URL: Will be set in the second commit
+
+## My process
+
+### Built with
+
+- Semantic HTML5 markup
+- CSS custom properties
+- Flexbox
+- Mobile-first workflow
+
+### What I learned
+
+I have learned how to use the "transition" property to gradually change the properties of elements.
+
+### Continued development
+
+I want to improve responsiveness of future projects by applying transitions for elements interacted with.
+
+### Useful resources
+
+- [Transition property](https://stackoverflow.com/questions/16489818/how-to-animate-color-of-a-link-on-hover) - This was very useful for the color transitions of the hovered buttons.
+
+## Author
+
+- Frontend Mentor - [@RogerToyoyoshi](https://www.frontendmentor.io/profile/RogerToyoyoshi)
+- GitHub - [RogerToyoyoshi](https://github.com/RogerToyoyoshi)
