@@ -29,8 +29,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: Will be set in the second commit
-- Live Site URL: Will be set in the second commit
+- Solution URL: https://github.com/RogerToyoyoshi/Social-Links-Profile
+- Live Site URL: https://social-links-profile-two-pearl.vercel.app/
 
 ## My process
 
